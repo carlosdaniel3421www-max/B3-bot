@@ -14,41 +14,42 @@
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-02"
+    "ultima_data_score": "2026-12-03"
   },
-  "RAIL3": {
+  "RENT3": {
+    "score_history": [
+      {
+        "score": 5,
+        "direcao": "venda"
+      }
+    ],
+    "ultima_data_score": "2026-12-03"
+  },
+  "JBSS32": {
     "score_history": [
       {
         "score": 4,
-        "direcao": "venda"
-      },
-      {
-        "score": 2,
-        "direcao": "neutro"
-      },
-      {
-        "score": 1,
-        "direcao": "neutro"
+        "direcao": "compra"
       }
     ],
-    "ultima_data_score": "2026-12-02"
+    "ultima_data_score": "2026-12-03"
   },
-  "PRIO3": {
+  "WEGE3": {
     "score_history": [
       {
         "score": 2,
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-02"
+    "ultima_data_score": "2026-12-03"
   },
-  "EQTL3": {
+  "PETR4": {
     "score_history": [
       {
-        "score": 1,
+        "score": 2,
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-02"
+    "ultima_data_score": "2026-12-03"
   }
 }
