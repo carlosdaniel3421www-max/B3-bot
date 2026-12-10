@@ -14,7 +14,7 @@
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
   "RENT3": {
     "score_history": [
@@ -31,7 +31,7 @@
         "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
   "LREN3": {
     "score_history": [
@@ -48,14 +48,13 @@
         "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
   "ITUB4": {
+    "score": 6,
+    "direcao": "venda",
+    "data_primeiro_alerta": "2026-12-10",
     "score_history": [
-      {
-        "score": 1,
-        "direcao": "neutro"
-      },
       {
         "score": 1,
         "direcao": "neutro"
@@ -63,78 +62,82 @@
       {
         "score": 4,
         "direcao": "venda"
-      }
-    ],
-    "ultima_data_score": "2026-12-08"
-  },
-  "VALE3": {
-    "score_history": [
-      {
-        "score": 2,
-        "direcao": "neutro"
       },
       {
-        "score": 2,
-        "direcao": "neutro"
-      }
-    ],
-    "ultima_data_score": "2026-12-08"
-  },
-  "PRIO3": {
-    "score": 6,
-    "direcao": "venda",
-    "data_primeiro_alerta": "2026-12-08",
-    "score_history": [
-      {
-        "score": 6,
+        "score": 7,
         "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
   "RAIL3": {
     "score_history": [
       {
         "score": 5,
         "direcao": "venda"
+      },
+      {
+        "score": 5,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
   "BBDC4": {
     "score_history": [
       {
         "score": 5,
         "direcao": "venda"
+      },
+      {
+        "score": 5,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
   "USIM5": {
     "score_history": [
       {
         "score": 5,
         "direcao": "venda"
+      },
+      {
+        "score": 5,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
   "ABEV3": {
     "score_history": [
       {
         "score": 4,
         "direcao": "compra"
+      },
+      {
+        "score": 4,
+        "direcao": "compra"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
   },
-  "GGBR4": {
+  "B3SA3": {
     "score_history": [
       {
-        "score": 0,
+        "score": 1,
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-08"
+    "ultima_data_score": "2026-12-10"
+  },
+  "WEGE3": {
+    "score_history": [
+      {
+        "score": 1,
+        "direcao": "neutro"
+      }
+    ],
+    "ultima_data_score": "2026-12-10"
   }
 }
