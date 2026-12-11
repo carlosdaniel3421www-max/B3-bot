@@ -1,21 +1,4 @@
 {
-  "SUZB3": {
-    "score_history": [
-      {
-        "score": 1,
-        "direcao": "neutro"
-      },
-      {
-        "score": 1,
-        "direcao": "neutro"
-      },
-      {
-        "score": 1,
-        "direcao": "neutro"
-      }
-    ],
-    "ultima_data_score": "2026-12-10"
-  },
   "RENT3": {
     "score_history": [
       {
@@ -31,7 +14,7 @@
         "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-10"
+    "ultima_data_score": "2026-12-11"
   },
   "LREN3": {
     "score_history": [
@@ -44,11 +27,11 @@
         "direcao": "venda"
       },
       {
-        "score": 5,
+        "score": 4,
         "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-10"
+    "ultima_data_score": "2026-12-11"
   },
   "ITUB4": {
     "score": 6,
@@ -56,11 +39,11 @@
     "data_primeiro_alerta": "2026-12-10",
     "score_history": [
       {
-        "score": 1,
-        "direcao": "neutro"
+        "score": 4,
+        "direcao": "venda"
       },
       {
-        "score": 4,
+        "score": 7,
         "direcao": "venda"
       },
       {
@@ -68,7 +51,7 @@
         "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-10"
+    "ultima_data_score": "2026-12-11"
   },
   "RAIL3": {
     "score_history": [
@@ -79,9 +62,13 @@
       {
         "score": 5,
         "direcao": "venda"
+      },
+      {
+        "score": 5,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-10"
+    "ultima_data_score": "2026-12-11"
   },
   "BBDC4": {
     "score_history": [
@@ -92,9 +79,13 @@
       {
         "score": 5,
         "direcao": "venda"
+      },
+      {
+        "score": 4,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-10"
+    "ultima_data_score": "2026-12-11"
   },
   "USIM5": {
     "score_history": [
@@ -105,39 +96,12 @@
       {
         "score": 5,
         "direcao": "venda"
-      }
-    ],
-    "ultima_data_score": "2026-12-10"
-  },
-  "ABEV3": {
-    "score_history": [
-      {
-        "score": 4,
-        "direcao": "compra"
       },
       {
-        "score": 4,
-        "direcao": "compra"
+        "score": 5,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-10"
-  },
-  "B3SA3": {
-    "score_history": [
-      {
-        "score": 1,
-        "direcao": "neutro"
-      }
-    ],
-    "ultima_data_score": "2026-12-10"
-  },
-  "WEGE3": {
-    "score_history": [
-      {
-        "score": 1,
-        "direcao": "neutro"
-      }
-    ],
-    "ultima_data_score": "2026-12-10"
+    "ultima_data_score": "2026-12-11"
   }
 }
