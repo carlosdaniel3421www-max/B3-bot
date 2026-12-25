@@ -14,13 +14,13 @@
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "USIM5": {
     "score_history": [
       {
-        "score": 5,
-        "direcao": "venda"
+        "score": 2,
+        "direcao": "neutro"
       },
       {
         "score": 2,
@@ -31,12 +31,12 @@
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "BBAS3": {
     "score_history": [
       {
-        "score": 4,
+        "score": 5,
         "direcao": "venda"
       },
       {
@@ -48,14 +48,10 @@
         "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "AXIA3": {
     "score_history": [
-      {
-        "score": 2,
-        "direcao": "neutro"
-      },
       {
         "score": 1,
         "direcao": "neutro"
@@ -63,9 +59,13 @@
       {
         "score": 2,
         "direcao": "neutro"
+      },
+      {
+        "score": 2,
+        "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "PETR4": {
     "score_history": [
@@ -82,7 +82,7 @@
         "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "ABEV3": {
     "score_history": [
@@ -93,9 +93,13 @@
       {
         "score": 4,
         "direcao": "venda"
+      },
+      {
+        "score": 4,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "VALE3": {
     "score_history": [
@@ -106,35 +110,51 @@
       {
         "score": 4,
         "direcao": "venda"
+      },
+      {
+        "score": 4,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "LREN3": {
     "score_history": [
       {
         "score": 5,
         "direcao": "venda"
+      },
+      {
+        "score": 5,
+        "direcao": "venda"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "ITUB4": {
     "score_history": [
       {
         "score": 2,
         "direcao": "neutro"
+      },
+      {
+        "score": 2,
+        "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   },
   "B3SA3": {
     "score_history": [
       {
         "score": 2,
         "direcao": "neutro"
+      },
+      {
+        "score": 2,
+        "direcao": "neutro"
       }
     ],
-    "ultima_data_score": "2026-12-24"
+    "ultima_data_score": "2026-12-25"
   }
 }
